@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday!</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #333;
+    }
+    header {
+      text-align: center;
+      padding: 20px;
+      background-color: #ff6f61;
+      color: white;
+    }
+    h1 {
+      font-size: 3rem;
+      margin: 10px 0;
+    }
+    nav {
+      margin: 20px 0;
+    }
+    nav a {
+      text-decoration: none;
+      margin: 0 15px;
+      color: white;
+      font-size: 1.2rem;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffebcc;
+    }
+    section {
+      padding: 20px;
+      text-align: center;
+    }
+    .photo-gallery img {
+      width: 200px;
+      height: auto;
+      margin: 10px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #ff6f61;
+      color: white;
+    }
+    button {
+      padding: 10px 20px;
+      background-color: #ff6f61;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    button:hover {
+      background-color: #ff8f81;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Happy Birthday, [Her Name]! 🎉</h1>
+    <nav>
+      <a href="#welcome">Welcome</a>
+      <a href="#message">Birthday Message</a>
+      <a href="#gallery">Photo Gallery</a>
+    </nav>
+  </header>
+
+  <section id="welcome">
+    <h2>Welcome to Your Birthday Surprise!</h2>
+    <p>This little website is made just for you, to make your day extra special. ❤️</p>
+    <button onclick="alert('You are amazing!')">Click Me!</button>
+  </section>
+
+  <section id="message">
+    <h2>Special Message</h2>
+    <p>
+      Dear [Her Name],<br>
+      On this special day, I just want to say that you light up the lives of everyone around you. May your birthday be as wonderful and amazing as you are. Wishing you all the happiness in the world. 💖
+    </p>
+  </section>
+
+  <section id="gallery" class="photo-gallery">
+    <h2>Your Favorite Moments</h2>
+    <img src="https://via.placeholder.com/200" alt="Placeholder Image 1">
+    <img src="https://via.placeholder.com/200" alt="Placeholder Image 2">
+    <img src="https://via.placeholder.com/200" alt="Placeholder Image 3">
+    <p>(You can replace these images with your own)</p>
+  </section>
+
+  <footer>
+    <p>Made with ❤️ by [Your Name]</p>
+  </footer>
+</body>
+</html>
